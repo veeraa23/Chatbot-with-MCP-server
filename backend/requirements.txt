@@ -1,0 +1,23 @@
+# FastAPI
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# LangChain with Azure OpenAI
+langchain
+langchain-openai
+langgraph
+
+# Official LangChain MCP Adapters
+langchain-mcp-adapters
+
+# MCP Server
+mcp
+
+# Azure Identity for DefaultAzureCredential
+azure-identity
+
+# Other dependencies  
+python-dotenv
+python-multipart
